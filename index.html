@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuôi Cá Kiểng 3D</title>
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="scene"></canvas>
+
+    <div id="hud">
+      <div class="hud-item">🪙 Xu: <span id="coins">0</span></div>
+      <div class="hud-item">🐠 Số cá: <span id="fishCount">0</span></div>
+      <button id="feedBtn" type="button">🍤 Cho ăn (5 xu)</button>
+      <div id="hint">Kéo chuột để xoay • Lăn chuột để zoom • Bấm vào cá để xem thông tin</div>
+    </div>
+
+    <div id="infoPanel" class="hidden">
+      <button id="infoClose" type="button" aria-label="Đóng">×</button>
+      <h3 id="infoName">—</h3>
+      <p>Loài: <span id="infoSpecies">—</span></p>
+      <p>Kích cỡ: <span id="infoSize">—</span></p>
+      <p>Đã ăn: <span id="infoEaten">0</span> viên</p>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
