@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuôi Cá Kiểng 3D</title>
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="scene"></canvas>
+
+    <div id="hud">
+      <div class="hud-item">🪙 Xu: <span id="coins">0</span></div>
+      <div class="hud-item">🐠 Số cá: <span id="fishCount">0</span></div>
+      <button id="feedBtn" type="button">🍤 Cho ăn (5 xu)</button>
+      <button id="shopBtn" type="button">🛒 Cửa hàng</button>
+      <button id="resetBtn" type="button">↩️ Chơi lại từ đầu</button>
+      <div id="hint">Kéo chuột để xoay • Lăn chuột để zoom • Bấm vào cá để xem thông tin</div>
+    </div>
+
+    <div id="shopPanel" class="hidden">
+      <h3>🛒 Cửa hàng cá</h3>
+      <p class="shop-note">Cá mới mua là cá con — cho ăn và chăm sóc để cá lớn, bán lại được giá hơn.</p>
+      <div id="shopList"></div>
+    </div>
+
+    <div id="infoPanel" class="hidden">
+      <button id="infoClose" type="button" aria-label="Đóng">×</button>
+      <h3 id="infoName">—</h3>
+      <p>Loài: <span id="infoSpecies">—</span></p>
+      <p>Giai đoạn: <span id="infoStage">—</span></p>
+      <p>Kích cỡ: <span id="infoSize">—</span></p>
+      <p>Độ no: <span id="infoHunger">—</span></p>
+      <p>Đã ăn: <span id="infoEaten">0</span> viên</p>
+      <button id="sellBtn" type="button">💰 Bán cá</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
