@@ -1,0 +1,1 @@
+{"dependencies":{"serve":"^14.2.4"},"description":"Game web nuôi cá kiểng 3D (Three.js) — Nuôi Cá Kiểng 3D","name":"aqua-fish-3d","private":true,"scripts":{"dev":"serve . -l 3000","start":"serve . -l 3000"},"version":"0.3.0"}
